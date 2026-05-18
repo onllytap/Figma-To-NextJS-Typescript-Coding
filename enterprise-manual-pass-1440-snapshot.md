@@ -1,0 +1,31 @@
+- generic [active] [ref=e1] [box=0,0,1425,6114]:
+  - main [ref=e2] [box=0,0,1425,6114]:
+    - generic [ref=e3] [box=0,0,1410,900]:
+      - generic [ref=e5] [box=0,0,1410,81]
+      - generic [ref=e12] [box=441,140,529,209]
+      - generic [ref=e21] [box=569,354,315,325]
+    - generic [ref=e25] [box=0,922,1410,704]:
+      - generic [ref=e26] [box=0,980,1410,127]
+      - generic [ref=e29] [box=93,1189,1225,368]
+    - generic [ref=e45] [box=0,1626,1410,548]:
+      - generic [ref=e48] [box=225,1705,315,390]
+      - generic [ref=e51] [box=732,1713,601,375]
+    - generic [ref=e64] [box=0,2174,1410,338]:
+      - heading "One tool to replace them all" [level=2] [ref=e65] [box=495,2219,420,48]
+      - paragraph [ref=e66] [box=384,2292,641,30]: Forget about jumping from one tool to another, just to get the job done.
+      - paragraph [ref=e67] [box=331,2338,749,30]: With our CRM, you get all the tools that you need in a single, easy to use application.
+      - generic [ref=e68] [box=535,2419,341,48]
+    - generic [ref=e71] [box=0,2512,1410,548]:
+      - generic [ref=e72] [box=48,2622,601,328]
+      - generic [ref=e85] [box=874,2591,315,390]
+    - generic [ref=e88] [box=0,3060,1410,1514]:
+      - generic [ref=e89] [box=0,3120,1410,127]
+      - generic [ref=e92] [box=0,3321,1410,617]
+    - generic [ref=e104] [box=0,4574,1410,1123]:
+      - generic [ref=e105] [box=0,4642,1410,96]
+      - generic [ref=e108] [box=337,4800,736,46]
+      - generic [ref=e119] [box=0,5602,1410,48]
+    - generic [ref=e122] [box=0,5697,1410,439]:
+      - generic [ref=e123] [box=108,5755,240,381]
+      - generic [ref=e126] [box=516,5755,818,381]
+  - alert [ref=e152] [box=-1,6113,1,1]
